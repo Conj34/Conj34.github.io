@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://conj34.github.io/index.html</loc>
-    <lastmod>2026-11-25T17:19:26.745Z</lastmod>
+    <lastmod>2026-12-11T18:15:44.564Z</lastmod>
   </url>
   <url>
     <loc>https://conj34.github.io/Learning/Python/CF/Easy/1758A.html</loc>
@@ -42,7 +42,7 @@
   </url>
   <url>
     <loc>https://conj34.github.io/Teaching/Teaching.html</loc>
-    <lastmod>2026-11-25T17:21:37.659Z</lastmod>
+    <lastmod>2026-12-11T18:14:44.703Z</lastmod>
   </url>
   <url>
     <loc>https://conj34.github.io/Research/SBRD.html</loc>
@@ -107,5 +107,9 @@
   <url>
     <loc>https://conj34.github.io/Learning/Old_Work/OldWork.html</loc>
     <lastmod>2026-11-25T17:19:26.553Z</lastmod>
+  </url>
+  <url>
+    <loc>https://conj34.github.io/Teaching/G42.html</loc>
+    <lastmod>2026-12-11T18:14:44.705Z</lastmod>
   </url>
 </urlset>

@@ -8,7 +8,7 @@ format: html
 
 ```{=html}
 <ul class="rows">
-  <li><div class="when code">G42</div><div><div class="what">Machine Learning</div><div class="detail">BSc in Economics, 2026/27. Parallel section, coordinated by Ricardo Queralt.</div></div></li>
+  <li><div class="when code">G42</div><div><div class="what"><a href="G42.html">Machine Learning</a></div><div class="detail">BSc in Economics, Fall 2026. Parallel section, coordinated by Ricardo Queralt.</div></div></li>
 </ul>
 ```
 

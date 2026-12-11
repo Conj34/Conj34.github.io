@@ -4,7 +4,7 @@
     "href": "index.html",
     "title": "Homepage",
     "section": "",
-    "text": "Mathematician working between graph theory and learning in games.\n      \n        Tenure Track Assistant Professor, CUNEF Universidad, Madrid\n        Visiting Fellow, London School of Economics\n      \n      \n        domenico.mergoni -at- cunef.edu\n        GitHub\n        arXiv\n        CV\n        Google Scholar\n      \n    \n  \n\n  \n    \n    \n      Simultaneous best responses in a random two-player potential game: the stronger the colour, the higher the potential, and rings mark pure Nash equilibria.  Paper\n      New game\n    \n  \n\n\n\n  \n    \n    Graphs with large minimum degree and no short odd cycles are 3-colourable\n     Combinatorial Theory, 2026\n  \n  \n    \n    Machine Learning for the BSc in Economics at CUNEF\n    2026/27\n  \n  \n    \n    Staring at the Sun, Irvin D. Yalom\n    and the rest of the shelf\n  \n\n\n\n  \n    \n    \n    New quote\n  \n  \n    \n    \n    New song"
+    "text": "Mathematician working between graph theory and learning in games.\n      \n        Tenure Track Assistant Professor, CUNEF Universidad, Madrid\n        Visiting Fellow, London School of Economics\n      \n      \n        domenico.mergoni -at- cunef.edu\n        GitHub\n        arXiv\n        CV\n        Google Scholar\n      \n    \n  \n\n  \n    \n    \n      Simultaneous best responses in a random two-player potential game: the stronger the colour, the higher the potential, and rings mark pure Nash equilibria.  Paper\n      New game\n    \n  \n\n\n\n  \n    \n    Graphs with large minimum degree and no short odd cycles are 3-colourable\n     Combinatorial Theory, 2026\n  \n  \n    \n    Machine Learning for the BSc in Economics at CUNEF\n    Fall 2026\n  \n  \n    \n    Staring at the Sun, Irvin D. Yalom\n    and the rest of the shelf\n  \n\n\n\n  \n    \n    \n    New quote\n  \n  \n    \n    \n    New song"
   },
   {
     "objectID": "index.html#research-in-brief",
@@ -88,14 +88,14 @@
     "href": "Teaching/Teaching.html",
     "title": "Teaching",
     "section": "",
-    "text": "G42Machine LearningBSc in Economics, 2026/27. Parallel section, coordinated by Ricardo Queralt."
+    "text": "G42Machine LearningBSc in Economics, Fall 2026. Parallel section, coordinated by Ricardo Queralt."
   },
   {
     "objectID": "Teaching/Teaching.html#cunef-universidad",
     "href": "Teaching/Teaching.html#cunef-universidad",
     "title": "Teaching",
     "section": "",
-    "text": "G42Machine LearningBSc in Economics, 2026/27. Parallel section, coordinated by Ricardo Queralt."
+    "text": "G42Machine LearningBSc in Economics, Fall 2026. Parallel section, coordinated by Ricardo Queralt."
   },
   {
     "objectID": "Teaching/Teaching.html#london-school-of-economics",
@@ -327,5 +327,12 @@
     "title": "University Notes",
     "section": "",
     "text": "You can find here some notes I took throught my years of education. Unfortunately, some of this material is in Italian. However, I hope it might be helpful to some students.\n\nGeometria Analitica e Algebra Lineare: Parte 1, Parte 2, Parte 3. Appunti completi di ottimo corso annuale tenuto dalla Prof. Fortuna presso l’università di Pisa nell’anno accademico 2015/16.\nAlgebra I: Automorfismi di \\(S_n\\), Prodotto libero di Gruppi, Esercitazioni 1, Esercitazioni Teoria di Galois. Appunti parziali di lezioni ed esercitazioni di un corso tenuto nell’anno accademico 2016/17 dai professori Gaiffi e Callegaro."
+  },
+  {
+    "objectID": "Teaching/G42.html",
+    "href": "Teaching/G42.html",
+    "title": "G42 (Machine Learning)",
+    "section": "",
+    "text": "Machine Learning for the BSc in Economics at CUNEF Universidad, Fall 2026 (first term of the academic year 2026/27). I taught a parallel section of the course, coordinated by Ricardo Queralt.\n\nCourse content (Official)\n\n\nIntroduction to Machine Learning: basic concepts and state of the art,\nMachine Learning methodologies: data processing, training and validation,\nMachine Learning algorithms: classification, regression and clustering,\nImplementation and applications: programming libraries for Machine Learning, use cases and applications.\n\n\nLecture notes and slides\n\nI prepared the lecture notes and slides below for my section. Each week opens with an economic decision framed as a prediction problem, develops the method that solves it, and closes with an implementation in Python. The course draws mainly on An Introduction to Statistical Learning with Applications in Python (ISLP), MIT 6.390 (Introduction to Machine Learning) and The Elements of Statistical Learning (ESL).\n\n\n\nWeek\nTopic\nMaterial\n\n\n\n\nWeek 1\nIntroduction: framing a Machine Learning problem\nNotes · Slides\n\n\nWeek 2\n\\(k\\)-nearest neighbours and cross-validation\nNotes · Slides\n\n\nWeek 3\nDecision trees\nNotes · Slides\n\n\nWeek 4\nEnsembles I: bagging and random forests\nNotes · Slides\n\n\nWeek 5\nModel evaluation\nNotes · Slides\n\n\nWeek 6\nBoosting\nNotes · Slides\n\n\nWeek 7\nGradient descent\nNotes · Slides\n\n\nWeek 8\nGradient boosting for classification\nNotes · Slides\n\n\nWeek 9\nClustering\nNotes · Slides\n\n\nWeek 10\nSupport vector machines\nNotes · Slides\n\n\nWeek 12\nLinear regression as a predictor\nNotes · Slides\n\n\nWeek 13\nRegularisation: Ridge, Lasso and Elastic Net\nNotes · Slides\n\n\nWeek 14\nLogistic regression, Naive Bayes and calibration\nNotes · Slides"
   }
 ]

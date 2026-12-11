@@ -1,0 +1,33 @@
+---
+title: "G42 <small><small><small>(Machine Learning)</small></small></small>"
+format: html
+---
+
+Machine Learning for the BSc in Economics at CUNEF Universidad, Fall 2026 (first term of the academic year 2026/27). I taught a parallel section of the course, coordinated by Ricardo Queralt.
+
+<h3>Course content <small><small><small>(Official)</small></small></small></h3>
+
+-   Introduction to Machine Learning: basic concepts and state of the art,
+-   Machine Learning methodologies: data processing, training and validation,
+-   Machine Learning algorithms: classification, regression and clustering,
+-   Implementation and applications: programming libraries for Machine Learning, use cases and applications.
+
+<h3>Lecture notes and slides</h3>
+
+I prepared the lecture notes and slides below for my section. Each week opens with an economic decision framed as a prediction problem, develops the method that solves it, and closes with an implementation in Python. The course draws mainly on *An Introduction to Statistical Learning with Applications in Python* (ISLP), MIT 6.390 (Introduction to Machine Learning) and *The Elements of Statistical Learning* (ESL).
+
+| Week    | Topic                                                    | Material                                                                                                         |
+|---------|----------------------------------------------------------|------------------------------------------------------------------------------------------------------------------|
+| Week 1  | Introduction: framing a Machine Learning problem         | [Notes](../Documents_files/G42/G42_Week01_Notes.pdf) · [Slides](../Documents_files/G42/G42_Week01_Slides.pdf) |
+| Week 2  | $k$-nearest neighbours and cross-validation              | [Notes](../Documents_files/G42/G42_Week02_Notes.pdf) · [Slides](../Documents_files/G42/G42_Week02_Slides.pdf) |
+| Week 3  | Decision trees                                           | [Notes](../Documents_files/G42/G42_Week03_Notes.pdf) · [Slides](../Documents_files/G42/G42_Week03_Slides.pdf) |
+| Week 4  | Ensembles I: bagging and random forests                  | [Notes](../Documents_files/G42/G42_Week04_Notes.pdf) · [Slides](../Documents_files/G42/G42_Week04_Slides.pdf) |
+| Week 5  | Model evaluation                                         | [Notes](../Documents_files/G42/G42_Week05_Notes.pdf) · [Slides](../Documents_files/G42/G42_Week05_Slides.pdf) |
+| Week 6  | Boosting                                                 | [Notes](../Documents_files/G42/G42_Week06_Notes.pdf) · [Slides](../Documents_files/G42/G42_Week06_Slides.pdf) |
+| Week 7  | Gradient descent                                         | [Notes](../Documents_files/G42/G42_Week07_Notes.pdf) · [Slides](../Documents_files/G42/G42_Week07_Slides.pdf) |
+| Week 8  | Gradient boosting for classification                     | [Notes](../Documents_files/G42/G42_Week08_Notes.pdf) · [Slides](../Documents_files/G42/G42_Week08_Slides.pdf) |
+| Week 9  | Clustering                                               | [Notes](../Documents_files/G42/G42_Week09_Notes.pdf) · [Slides](../Documents_files/G42/G42_Week09_Slides.pdf) |
+| Week 10 | Support vector machines                                  | [Notes](../Documents_files/G42/G42_Week10_Notes.pdf) · [Slides](../Documents_files/G42/G42_Week10_Slides.pdf) |
+| Week 12 | Linear regression as a predictor                         | [Notes](../Documents_files/G42/G42_Week12_Notes.pdf) · [Slides](../Documents_files/G42/G42_Week12_Slides.pdf) |
+| Week 13 | Regularisation: Ridge, Lasso and Elastic Net             | [Notes](../Documents_files/G42/G42_Week13_Notes.pdf) · [Slides](../Documents_files/G42/G42_Week13_Slides.pdf) |
+| Week 14 | Logistic regression, Naive Bayes and calibration         | [Notes](../Documents_files/G42/G42_Week14_Notes.pdf) · [Slides](../Documents_files/G42/G42_Week14_Slides.pdf) |
