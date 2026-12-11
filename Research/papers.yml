@@ -90,13 +90,6 @@
   venue: "The Electronic Journal of Combinatorics, Vol 31, Iss. 2 (2024), P2.11"
   topic: combinatorics
 
-- title: "Partition universality for hypergraphs of bounded degeneracy and degree"
-  authors: "with P. Allen, J. Böttcher"
-  status: published
-  status-label: "Conference paper"
-  venue: "Eurocomb 2023, Prague"
-  topic: combinatorics
-
 - title: "Re-ILS: a metaheuristic approach for cardinality-constrained optimization"
   authors: "with Jian Shen"
   status: note
