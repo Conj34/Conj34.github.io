@@ -3,7 +3,7 @@ title: "G42 <small><small><small>(Machine Learning)</small></small></small>"
 format: html
 ---
 
-Machine Learning for the BSc in Economics at CUNEF Universidad, Fall 2026 (first term of the academic year 2026/27). I taught a parallel section of the course, coordinated by Ricardo Queralt.
+Machine Learning for the BSc in Economics at CUNEF Universidad, Fall 2026 (first term of the academic year 2026/27). I taught a parallel section of the course.
 
 <h3>Course content <small><small><small>(Official)</small></small></small></h3>
 

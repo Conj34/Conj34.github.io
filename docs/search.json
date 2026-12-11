@@ -88,14 +88,14 @@
     "href": "Teaching/Teaching.html",
     "title": "Teaching",
     "section": "",
-    "text": "G42Machine LearningBSc in Economics, Fall 2026. Parallel section, coordinated by Ricardo Queralt."
+    "text": "G42Machine LearningBSc in Economics, Fall 2026. Parallel section."
   },
   {
     "objectID": "Teaching/Teaching.html#cunef-universidad",
     "href": "Teaching/Teaching.html#cunef-universidad",
     "title": "Teaching",
     "section": "",
-    "text": "G42Machine LearningBSc in Economics, Fall 2026. Parallel section, coordinated by Ricardo Queralt."
+    "text": "G42Machine LearningBSc in Economics, Fall 2026. Parallel section."
   },
   {
     "objectID": "Teaching/Teaching.html#london-school-of-economics",
@@ -333,6 +333,6 @@
     "href": "Teaching/G42.html",
     "title": "G42 (Machine Learning)",
     "section": "",
-    "text": "Machine Learning for the BSc in Economics at CUNEF Universidad, Fall 2026 (first term of the academic year 2026/27). I taught a parallel section of the course, coordinated by Ricardo Queralt.\n\nCourse content (Official)\n\n\nIntroduction to Machine Learning: basic concepts and state of the art,\nMachine Learning methodologies: data processing, training and validation,\nMachine Learning algorithms: classification, regression and clustering,\nImplementation and applications: programming libraries for Machine Learning, use cases and applications.\n\n\nLecture notes and slides\n\nI prepared the lecture notes and slides below for my section. Each week opens with an economic decision framed as a prediction problem, develops the method that solves it, and closes with an implementation in Python. The course draws mainly on An Introduction to Statistical Learning with Applications in Python (ISLP), MIT 6.390 (Introduction to Machine Learning) and The Elements of Statistical Learning (ESL).\n\n\n\nWeek\nTopic\nMaterial\n\n\n\n\nWeek 1\nIntroduction: framing a Machine Learning problem\nNotes · Slides\n\n\nWeek 2\n\\(k\\)-nearest neighbours and cross-validation\nNotes · Slides\n\n\nWeek 3\nDecision trees\nNotes · Slides\n\n\nWeek 4\nEnsembles I: bagging and random forests\nNotes · Slides\n\n\nWeek 5\nModel evaluation\nNotes · Slides\n\n\nWeek 6\nBoosting\nNotes · Slides\n\n\nWeek 7\nGradient descent\nNotes · Slides\n\n\nWeek 8\nGradient boosting for classification\nNotes · Slides\n\n\nWeek 9\nClustering\nNotes · Slides\n\n\nWeek 10\nSupport vector machines\nNotes · Slides\n\n\nWeek 12\nLinear regression as a predictor\nNotes · Slides\n\n\nWeek 13\nRegularisation: Ridge, Lasso and Elastic Net\nNotes · Slides\n\n\nWeek 14\nLogistic regression, Naive Bayes and calibration\nNotes · Slides"
+    "text": "Machine Learning for the BSc in Economics at CUNEF Universidad, Fall 2026 (first term of the academic year 2026/27). I taught a parallel section of the course.\n\nCourse content (Official)\n\n\nIntroduction to Machine Learning: basic concepts and state of the art,\nMachine Learning methodologies: data processing, training and validation,\nMachine Learning algorithms: classification, regression and clustering,\nImplementation and applications: programming libraries for Machine Learning, use cases and applications.\n\n\nLecture notes and slides\n\nI prepared the lecture notes and slides below for my section. Each week opens with an economic decision framed as a prediction problem, develops the method that solves it, and closes with an implementation in Python. The course draws mainly on An Introduction to Statistical Learning with Applications in Python (ISLP), MIT 6.390 (Introduction to Machine Learning) and The Elements of Statistical Learning (ESL).\n\n\n\nWeek\nTopic\nMaterial\n\n\n\n\nWeek 1\nIntroduction: framing a Machine Learning problem\nNotes · Slides\n\n\nWeek 2\n\\(k\\)-nearest neighbours and cross-validation\nNotes · Slides\n\n\nWeek 3\nDecision trees\nNotes · Slides\n\n\nWeek 4\nEnsembles I: bagging and random forests\nNotes · Slides\n\n\nWeek 5\nModel evaluation\nNotes · Slides\n\n\nWeek 6\nBoosting\nNotes · Slides\n\n\nWeek 7\nGradient descent\nNotes · Slides\n\n\nWeek 8\nGradient boosting for classification\nNotes · Slides\n\n\nWeek 9\nClustering\nNotes · Slides\n\n\nWeek 10\nSupport vector machines\nNotes · Slides\n\n\nWeek 12\nLinear regression as a predictor\nNotes · Slides\n\n\nWeek 13\nRegularisation: Ridge, Lasso and Elastic Net\nNotes · Slides\n\n\nWeek 14\nLogistic regression, Naive Bayes and calibration\nNotes · Slides"
   }
 ]
